@@ -1,0 +1,62 @@
+## .NET / ASP.NET (CuratinShop.Server)
+CuratinShop.Server/[Bb]in/
+CuratinShop.Server/[Oo]bj/
+CuratinShop.Server/[Ll]og/
+CuratinShop.Server/[Ll]ogs/
+CuratinShop.Server/artifacts/
+CuratinShop.Server/Properties/launchSettings.json
+CuratinShop.Server/appsettings.Development.json
+CuratinShop.Server/appsettings.Local.json
+
+# Общие артефакты .NET и Visual Studio
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+*.nupkg
+*.snupkg
+*.tmp
+*.log
+*.pdb
+*.cache
+!*.cache/
+*.publishsettings
+*.pubxml
+!*.pubxml.user
+*.pfx
+NuGetScratch/
+
+## React + Vite (CurtainShop.Client)
+CurtainShop.Client/node_modules/
+CurtainShop.Client/dist/
+CurtainShop.Client/dist-ssr/
+CurtainShop.Client/.vite/
+CurtainShop.Client/*.local
+CurtainShop.Client/*.tsbuildinfo
+CurtainShop.Client/.eslintcache
+
+# Переменные окружения и логи пакетов
+CurtainShop.Client/.env
+CurtainShop.Client/.env.*
+!CurtainShop.Client/.env.example
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+## IDE и ОС
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
